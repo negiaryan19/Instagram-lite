@@ -1,0 +1,16 @@
+# Environment & credentials
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Logs & uploads
+logs/
+uploads/
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
